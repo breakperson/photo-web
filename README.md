@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Photo Website
 
 一个基于 Next.js 的照片展示网站。
@@ -13,7 +14,7 @@
 在终端中执行以下命令。将 `<仓库地址>` 替换为此项目的 GitHub 仓库地址：
 
 ```bash
-git clone <仓库地址>
+git clone https://github.com/breakperson/photo-web
 cd photo-website
 npm ci
 npm run dev
@@ -38,3 +39,6 @@ npm run lint
 ```
 
 运行 ESLint 检查代码。
+=======
+# photo-web
+>>>>>>> 932e711d71553685b3d4ca3801963e31174e8f55
